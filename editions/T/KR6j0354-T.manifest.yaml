@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0354/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0354/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛祕密善門陀羅尼呪經
+  identifiers:
+    krp: KR6j0354
+    cbeta: T20n1138a
+    cbeta_old_id: T20n1138a
+    authorityid: CA0001744a
+    json_key: T1138a
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1138a.xml
+    old_id: T20n1138a
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0354_000-T.yaml, hash: 'sha256:22f6af4b2764c37fe9e02d0a6de81314ecd1497786e665999f614d0d667f55ef'}
+  - {seq: 1, filename: KR6j0354_001-T.yaml, hash: 'sha256:c9373145279069c3f4a0f34e4df758b4a57e20ed9fe94f694296614fa615b047'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0354_000-T.markers.yaml, hash: 'sha256:bc85491484e0bd4addb4606a9636fc2bfeb24a86d8e8f3b711ee18d6315e8f96'}
+  - {seq: 1, role: markers, filename: assets/KR6j0354_001-T.markers.yaml, hash: 'sha256:830038a4e283968ff4b80035e763fa86bde46bce770e36c9086bc633c2ad768e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0354_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1475
+  label: 金剛祕密善門陀羅尼呪經
+  type: juan
+  level: 1
+hash: sha256:84d5d25cbb50a33c32b1857714aec03a402faa2d534087f6ecc12750b33d590e

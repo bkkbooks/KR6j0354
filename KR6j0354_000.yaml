@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0354/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛祕密善門陀羅尼呪經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1138a.xml
+    old_id: T20n1138a
+hash: sha256:22f6af4b2764c37fe9e02d0a6de81314ecd1497786e665999f614d0d667f55ef
