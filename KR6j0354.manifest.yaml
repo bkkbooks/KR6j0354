@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0354_000.yaml, hash: 'sha256:22f6af4b2764c37fe9e02d0a6de81314ecd1497786e665999f614d0d667f55ef'}
-  - {seq: 1, filename: KR6j0354_001.yaml, hash: 'sha256:eea53821c543c9a6537fe7c22e7d6465bedc1affbdf0f3fe5ee17a899c9073c9'}
+  - {seq: 1, filename: KR6j0354_001.yaml, hash: 'sha256:c9373145279069c3f4a0f34e4df758b4a57e20ed9fe94f694296614fa615b047'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0354_001.markers.yaml, hash: 'sha256:d74c36336b430c554e316d382b4f25f7d5f61031bb9400d5f72948f83ebae0f4'}
+  - {seq: 0, role: markers, filename: assets/KR6j0354_000.markers.yaml, hash: 'sha256:90c77a11f8287d3b8ae0ed57f59af0f0c26dca0e574f5a3af2c6505cd89800b9'}
+  - {seq: 1, role: markers, filename: assets/KR6j0354_001.markers.yaml, hash: 'sha256:96a0191554540a0000a6c661ce81e03e70701a3d393859b4877dd1144eac1296'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 金剛祕密善門陀羅尼呪經
   type: juan
   level: 1
-hash: sha256:363bf8d1d558c9c62d649b8914cc0b2b7066fac484a34982ac81b0310979c87c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1b3b0b7720c9562af327d42c55443df79c1887ff6cdb4b7786aa983726f17697
 editions:
 - short: T
