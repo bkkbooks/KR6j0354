@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0354/v1
 canonical_location: https://kanripo.org/bkk/KR6j0354/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛祕密善門陀羅尼呪經
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0354_000.yaml, hash: 'sha256:22f6af4b2764c37fe9e02d0a6de81314ecd1497786e665999f614d0d667f55ef'}
-  - {seq: 1, filename: KR6j0354_001.yaml, hash: 'sha256:c9373145279069c3f4a0f34e4df758b4a57e20ed9fe94f694296614fa615b047'}
+  - {seq: 1, filename: KR6j0354_001.yaml, hash: 'sha256:f2d7f6d14c40ba645c864756e3ea964d91321559c5d1ef0456446891790007cc'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0354_000.markers.yaml, hash: 'sha256:90c77a11f8287d3b8ae0ed57f59af0f0c26dca0e574f5a3af2c6505cd89800b9'}
-  - {seq: 1, role: markers, filename: assets/KR6j0354_001.markers.yaml, hash: 'sha256:96a0191554540a0000a6c661ce81e03e70701a3d393859b4877dd1144eac1296'}
+  - {seq: 1, role: markers, filename: assets/KR6j0354_001.markers.yaml, hash: 'sha256:b015831cb4bfbf6183f282e11ab6dc4467ea69042bb810c2d6016493d36a29bc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 金剛祕密善門陀羅尼呪經
   type: juan
   level: 1
-hash: sha256:1b3b0b7720c9562af327d42c55443df79c1887ff6cdb4b7786aa983726f17697
+hash: sha256:17850eac24524406d71b11660d7b1a485ecacc4d519d629548011c197055a040
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
